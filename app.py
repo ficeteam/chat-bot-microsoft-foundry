@@ -12,11 +12,11 @@ def Index():
 def Chat():
     prompt = request.form.get('chat')
     
-    endpoint = ""
+    endpoint = "https://ai-trainer7035ai548915435174.openai.azure.com/"
     model_name = "gpt-4o"
     deployment = "gpt-4o-2"
 
-    subscription_key = ""
+    subscription_key = "5bDJFIXjjJu2KqwYDGKScMUIFuOdMZKwpUvcE5aVYlGdHCq4MUdqJQQJ99CCACHYHv6XJ3w3AAAAACOGO9IV"
     api_version = "2024-12-01-preview"
 
     client = AzureOpenAI(
